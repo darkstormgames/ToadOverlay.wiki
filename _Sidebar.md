@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/darkstormgames/ToadOverlay/wiki)
 * [Installation]()
 * [Commands]()
   * [Server Commands]()
