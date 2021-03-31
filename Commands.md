@@ -1,4 +1,3 @@
-# Commands
 All commands of this bot are split in three categories:
 * User commands (These are for everything that happens on your discord server)
 * DM commands (These are for managing your overlay (e.g.: changing the appearance or deleting all your data))
