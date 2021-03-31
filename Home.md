@@ -1,5 +1,8 @@
 Welcome to the ToadOverlay wiki!
 
-Still empty here...
+Here you can get some help on how to set up or edit your overlay, as well as an overview and explanation of all commands.
 
-I will update the wiki, when I have the time to work on it.
+As documentation is an extremely tedious and annoying process, this wiki will get updated step by step as I have the time (and motivation) to do so.
+
+## Available pages
+[Commands](https://github.com/darkstormgames/ToadOverlay/wiki/Commands): Provides an overview for all available commands with a short description.
