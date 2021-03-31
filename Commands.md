@@ -3,6 +3,7 @@ All commands of this bot are split in three categories:
 * User commands (These are for everything that happens on your discord server)
 * DM commands (These are for managing your overlay (e.g.: changing the appearance or deleting all your data))
 * Toad commands (These are not executable by the user itself. They are just reading data from whatever Toad sends)
+
 For more information (like alternative short commands) on commands, visit the corresponding wiki page.
 
 ## Full list of commands
