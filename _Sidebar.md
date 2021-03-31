@@ -1,6 +1,6 @@
 * [Home](https://github.com/darkstormgames/ToadOverlay/wiki)
 * [Installation]()
-* [Commands]()
+* [Commands](https://github.com/darkstormgames/ToadOverlay/wiki/Commands)
   * [Server Commands]()
   * [Direct Message Commands]()
 * [Editing the overlay]()
